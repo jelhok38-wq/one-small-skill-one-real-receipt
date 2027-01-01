@@ -35,3 +35,6 @@ python3 main.py
 
 `main.py` prints the three-bucket ledger for this receipt and checks that
 paid out, wallet, and in review stay separate.
+
+[![make.fun](https://img.shields.io/badge/make.fun-One%20Small%20Skill%2C%20One%20Real%20Receipt-ff69b4)](https://make.fun/bounty/u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61)
+
