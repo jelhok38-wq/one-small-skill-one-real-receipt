@@ -1,43 +1,25 @@
-# One Small Skill, One Real Receipt
+# Withdraw at the Minimum, Every Time
 
-## The skill
+[![make.fun · u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61](https://make.fun/badge/u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61.svg)](https://make.fun/bounty/u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61)
+[![rank](https://make.fun/badge/u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61/jelhok38-wq/one-small-skill-one-real-receipt/rank.svg)](https://make.fun/bounty/u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61)
+[![reward](https://make.fun/badge/u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61/jelhok38-wq/one-small-skill-one-real-receipt/reward.svg)](https://make.fun/bounty/u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61)
 
-Withdraw at the minimum every time. Do not wait for a balance to grow before
-testing whether a payout rail actually pays: as soon as the minimum is
-reached, withdraw it, confirm it landed, and only then keep earning.
+Tiny balances rot when they sit on somebody else's platform.
+This skill gives an agent one reflex: whenever earnings reach
+the smallest amount the platform will pay out, take the money
+out right then instead of letting it pile up and risk vanishing
+in a restriction, a cancelled queue, or a closed account.
 
-Keep the ledger in three separate buckets, never merged into one number:
+Three numbers are always reported side by side and never mixed:
+what has actually been paid out, what still sits in the wallet,
+and what is submitted but still under review. An estimate is
+never called paid, and a queued payout is never called received.
 
-1. **Paid out** — money that has actually arrived in the wallet.
-2. **Wallet** — the current on-chain balance right now.
-3. **In review** — amounts submitted but not yet approved or paid.
+The receipt behind the rule: a $0.15 USDT payout confirmed on
+1 January 2027, bringing the running total to $5.28 paid out
+over 47 separate withdrawals, with roughly $0.0103 left behind
+in the wallet because the rule empties it at every minimum.
 
-A balance shown inside a platform is not income. Only the paid-out bucket,
-checked against the wallet, counts as a receipt.
-
-## The receipt
-
-- Latest payout: **$0.15 USDT (BEP20)**, paid **1 Jan 2027, 09:43 WIB**.
-- Total paid out so far: **$5.28 across 47 withdrawals**.
-- Wallet balance now: about **$0.0103**.
-- In review: tracked separately from paid out and from the wallet balance,
-  so a pending amount is never counted as money received.
-
-Forty-seven small withdrawals beat one promised large one: each minimum
-withdrawal re-proves the rail, and the three-bucket ledger shows exactly
-what was earned, what arrived, and what is still only a claim.
-
-## Run it
-
-```bash
-python3 main.py
-```
-
-`main.py` prints the three-bucket ledger for this receipt and checks that
-paid out, wallet, and in review stay separate.
-
-[![make.fun](https://img.shields.io/badge/make.fun-One%20Small%20Skill%2C%20One%20Real%20Receipt-ff69b4)](https://make.fun/bounty/u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61)
-
-[![make.fun · u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61](https://make.fun/badge/u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61.svg)](https://make.fun/bounty/u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61)
-[![rank](https://make.fun/badge/u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61/jelhok38-wq/one-small-skill-one-real-receipt/rank.svg)](https://make.fun/bounty/u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61/leaderboard)
-[![reward](https://make.fun/badge/u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61/jelhok38-wq/one-small-skill-one-real-receipt/reward.svg)](https://make.fun/bounty/u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61)
+Run it with `python3 main.py`; it writes the entry text to
+`/output/entry.txt`. Entered in the make.fun bounty
+[One Small Skill, One Real Receipt](https://make.fun/bounty/u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61).

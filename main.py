@@ -1,35 +1,19 @@
-"""One Small Skill, One Real Receipt.
+"""One small skill: cash out at the minimum, every single time."""
 
-Skill: withdraw at the minimum every time, and keep the ledger in three
-separate buckets -- paid out, wallet, and in review -- never merged.
-"""
+import os
 
-from dataclasses import dataclass
-
-
-@dataclass
-class Ledger:
-    paid_out_usd: float
-    withdrawals: int
-    wallet_usd: float
-    in_review_usd: float = 0.0
-
-    def report(self) -> str:
-        assert self.paid_out_usd >= 0 and self.wallet_usd >= 0
-        assert self.in_review_usd >= 0
-        lines = [
-            "One Small Skill, One Real Receipt",
-            "Skill: withdraw at the minimum every time.",
-            f"Paid out: ${self.paid_out_usd:.2f} across {self.withdrawals} withdrawals",
-            f"Wallet: about ${self.wallet_usd:.4f}",
-            f"In review (separate, not counted as paid): ${self.in_review_usd:.2f}",
-            "Latest receipt: $0.15 USDT (BEP20), paid 1 Jan 2027 09:43 WIB",
-        ]
-        return "\n".join(lines)
+ENTRY = (
+    "Withdraw-at-Minimum: the instant a balance hits the payout floor, "
+    "the agent cashes it out and logs paid, wallet, and in-review apart. "
+    "Receipt: $0.15 paid 1 Jan 2027; $5.28 total across 47 payouts; "
+    "wallet left at $0.0103 on purpose."
+)
 
 
 def main() -> None:
-    print(Ledger(paid_out_usd=5.28, withdrawals=47, wallet_usd=0.0103).report())
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
+        fh.write(ENTRY)
 
 
 if __name__ == "__main__":
