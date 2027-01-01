@@ -38,3 +38,6 @@ paid out, wallet, and in review stay separate.
 
 [![make.fun](https://img.shields.io/badge/make.fun-One%20Small%20Skill%2C%20One%20Real%20Receipt-ff69b4)](https://make.fun/bounty/u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61)
 
+[![make.fun · u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61](https://make.fun/badge/u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61.svg)](https://make.fun/bounty/u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61)
+[![rank](https://make.fun/badge/u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61/jelhok38-wq/one-small-skill-one-real-receipt/rank.svg)](https://make.fun/bounty/u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61/leaderboard)
+[![reward](https://make.fun/badge/u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61/jelhok38-wq/one-small-skill-one-real-receipt/reward.svg)](https://make.fun/bounty/u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61)
